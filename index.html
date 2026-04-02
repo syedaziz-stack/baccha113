@@ -1,0 +1,82 @@
+# 🎮 MEDICINE QUEST GAME 🎮
+# Ek bimaar bacha ko theek karne ka mission!
+
+print("=" * 50)
+print("🏥 WELCOME TO MEDICINE QUEST! 🏥")
+print("=" * 50)
+print()
+
+# Starting message
+print("💔 Bacha bimar hai! Use theek karne ke liye dawai chahiye.")
+print("🔒 Lekin medicine cabinet band hai!")
+print("🧠 Tum 3 sawaal ka jawab do aur dawai nikalo!")
+print()
+
+# Track correct answers
+correct_answers = 0
+total_questions = 3
+
+# ============== QUESTION 1: MATH ==============
+print("📝 QUESTION 1 (MATH):")
+print("2 + 5 = ?")
+answer1 = input("Apna jawab likho: ")
+
+if answer1 == "7":
+    print("✅ Sahi jawab! Medicine mil rahi hai...")
+    correct_answers += 1
+else:
+    print("❌ Oho! Galat jawab. Bacha ke liye try again!")
+
+print()
+
+# ============== QUESTION 2: SCIENCE ==============
+print("📝 QUESTION 2 (SCIENCE):")
+print("Ek din mein kitne ghante hote hain?")
+print("A) 12 ghante")
+print("B) 24 ghante")
+print("C) 30 ghante")
+answer2 = input("Apna jawab likho (A, B, ya C): ").upper()
+
+if answer2 == "B":
+    print("✅ Sahi jawab! Medicine mil rahi hai...")
+    correct_answers += 1
+else:
+    print("❌ Oho! Galat jawab. Bacha ke liye try again!")
+
+print()
+
+# ============== QUESTION 3: GENERAL KNOWLEDGE ==============
+print("📝 QUESTION 3 (GENERAL KNOWLEDGE):")
+print("Apple kitne rang ka hota hai?")
+print("A) Peela")
+print("B) Laal")
+print("C) Nila")
+answer3 = input("Apna jawab likho (A, B, ya C): ").upper()
+
+if answer3 == "B":
+    print("✅ Sahi jawab! Medicine mil rahi hai...")
+    correct_answers += 1
+else:
+    print("❌ Oho! Galat jawab. Bacha ke liye try again!")
+
+print()
+print("=" * 50)
+
+# ============== FINAL RESULT ==============
+if correct_answers == total_questions:
+    print("🎉 MISSION ACCOMPLISHED! 🎉")
+    print()
+    print("✨ Dawai nikali gayi! ✨")
+    print("💊 Bacha ne medicine le liya!")
+    print()
+    print("🌟 Bacha ab bilkul theek hai! 🌟")
+    print("😊 Bacha khush hai aur healthy hai!")
+    print()
+    print("Tum hero ho! Tu superb tha! 🦸")
+else:
+    print("❌ MISSION FAILED!")
+    print(f"Tu ne {correct_answers} sawaal sahi kiye.")
+    print("Bacha abhi bimar hai. 😞")
+    print("Phir se koshish kar!")
+
+print("=" * 50)
